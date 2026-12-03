@@ -12,6 +12,10 @@
   "gitIgnoredAuthors": [
     "41898282+github-actions[bot]@users.noreply.github.com"
   ],
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboard": {
+    "osvVulnerabilitySummary": "all"
+  },
   "lockFileMaintenance": {
     "automerge": true
   },
@@ -19,7 +23,9 @@
     "dependencyDashboardApproval": true
   },
   "vulnerabilityAlerts": {
-    "dependencyDashboardApproval": false
+    "dependencyDashboardApproval": false,
+    "automerge": true,
+    "labels": ["security"]
   },
   "packageRules": [
       {
