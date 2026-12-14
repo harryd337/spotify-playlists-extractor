@@ -22,7 +22,7 @@ repos:
             language: python
             additional_dependencies:
                 - types-toml==0.10.8.20260518
-                - types-Markdown==3.11.3.20261108
+                - types-Markdown==3.11.4.20261206
 
     # Pre-commit hooks
     - repo: https://github.com/pre-commit/pre-commit-hooks
